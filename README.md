@@ -24,4 +24,5 @@ Todas aceitam categoria e período (data de início e fim):
 
 ## Prints
 ![Painel](prints/painel.png)
+![Painel](prints/painel2.png)
 ![Conversa](prints/chat.png)
