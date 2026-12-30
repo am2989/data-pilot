@@ -21,3 +21,7 @@ Todas aceitam categoria e período (data de início e fim):
 - Métrica nova: receita média por cliente.
 - Gráfico novo: cinco cidades que mais vendem.
 - Intenção nova: perguntas por período de datas.
+
+## Prints
+![Painel](prints/painel.png)
+![Conversa](prints/chat.png)
